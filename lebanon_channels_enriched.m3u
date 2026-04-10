@@ -1,0 +1,41 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="aljadeed.lb" tvg-name="Al Jadeed" group-title="Lebanese TV" tvg-language="Arabic" tvg-country="Lebanon" tvg-region="MENA",Al Jadeed
+#EXTVLCOPT:network-caching=1000
+http://185.9.2.18/chid_391/mono.m3u8
+
+#EXTINF:-1 tvg-id="rt.en" tvg-name="RT English" group-title="International News" tvg-language="English" tvg-country="Russia" tvg-region="International",RT English
+#EXTVLCOPT:network-caching=1000
+https://rt-glb.rttv.com/live/rtnews/playlist.m3u8
+
+#EXTINF:-1 tvg-id="bloomberg.eu" tvg-name="Bloomberg EU" group-title="Business News" tvg-language="English" tvg-country="Europe" tvg-region="Europe" x-duration-ms="48600",Bloomberg EU
+https://bloomberg.com/media-manifest/streams/eu.m3u8
+
+#EXTINF:-1 tvg-id="reuters.int" tvg-name="Reuters" group-title="International News" tvg-language="English" tvg-country="International" tvg-region="International" x-duration-ms="54000",Reuters
+https://amg00453-reuters-amg00453c1-samsung-de-2111.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-samsungde/playlist.m3u8
+
+#EXTINF:-1 tvg-id="almayadeen.lb" tvg-name="Al Mayadeen" group-title="Pan-Arab News" tvg-language="Arabic" tvg-country="Lebanon" tvg-region="MENA" x-duration-ms="60000",Al Mayadeen
+https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="cnn.int" tvg-name="CNN International" group-title="International News" tvg-language="English" tvg-country="United States" tvg-region="International" x-duration-ms="64120",CNN International
+https://dqmhiwgbe98iq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1e8xhm2nv4xdw/index.m3u8
+
+#EXTINF:-1 tvg-id="foxnews.us" tvg-name="Fox News" group-title="US News" tvg-language="English" tvg-country="United States" tvg-region="North America" x-duration-ms="60000",Fox News
+#EXTVLCOPT:network-caching=1000
+https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="mtv.lb" tvg-name="MTV Lebanon" group-title="Lebanese TV" tvg-language="Arabic" tvg-country="Lebanon" tvg-region="MENA" x-duration-ms="25000",MTV Lebanon
+#EXTVLCOPT:network-caching=1000
+https://hms.pfs.gdn/v1/broadcast/mtv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="aje.qa" tvg-name="Al Jazeera English" group-title="International News" tvg-language="English" tvg-country="Qatar" tvg-region="MENA" x-duration-ms="60000",Al Jazeera English
+#EXTVLCOPT:network-caching=1000
+https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
+
+#EXTINF:-1 tvg-id="aja.qa" tvg-name="Al Jazeera Arabic" group-title="Pan-Arab News" tvg-language="Arabic" tvg-country="Qatar" tvg-region="MENA" x-duration-ms="60000",Al Jazeera Arabic
+#EXTVLCOPT:network-caching=1000
+https://live-hls-apps-aja.getaj.net/AJA/03.m3u8
+
+#EXTINF:-1 tvg-id="ajm.qa" tvg-name="Al Jazeera Mubasher" group-title="Live / Events" tvg-language="Arabic" tvg-country="Qatar" tvg-region="MENA" x-duration-ms="60000",Al Jazeera Mubasher
+#EXTVLCOPT:network-caching=1000
+https://live-hls-apps-ajm.getaj.net/AJM/04.m3u8
+
